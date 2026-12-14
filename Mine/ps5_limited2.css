@@ -74,7 +74,7 @@
 }
 
 .ds4 .touchpad.pressed {
-    background: url(Touchpad.png);
+    background: url(Touchpad2.png);
 }
 
 .ds4 .meta {
@@ -139,7 +139,7 @@
 .ds4 .a {
     background-position: 0 0;
     left: 62px;
-	top: 0px;
+	top: 130px;
 }
 
 .ds4 .b {
@@ -170,7 +170,7 @@
 
 .ds4 .stick {
     position: absolute;
-    background: url(Stick.png);
+    background: url(Stick2.png);
 	height: 106px;
     width: 106px;
 }
