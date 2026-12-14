@@ -5,7 +5,6 @@
 	height: 713px;
     width: 903px;
     position: absolute;
-	border: 10px solid red !important;
 }
 
 .ds4.disconnected {
@@ -140,21 +139,25 @@
 .ds4 .a {
     background-position: 0 0;
     left: 62px;
+	top: 0px;
 }
 
 .ds4 .b {
     background-position: -62px 0;
-    top: 62px;
+    top: 65px;
+	left: 0px;
 }
 
 .ds4 .x {
     background-position: -124px 0;
     top: 62px;
+	left: 0px;
 }
 
 .ds4 .y {
     background-position: 58px 0;
-    left: 62px;
+    top: 0px;
+	left: 62px;
 }
 
 .ds4 .sticks {
