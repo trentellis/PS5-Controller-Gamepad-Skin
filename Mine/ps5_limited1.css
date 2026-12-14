@@ -145,7 +145,7 @@
 .ds4 .b {
     background-position: -62px 0;
     top: 65px;
-	left: 0px;
+	left: 125px;
 }
 
 .ds4 .x {
@@ -221,7 +221,7 @@
 }
 
 .ds4 .face.left {
-    top: 48px;
+    top: 55px;
     background-position: 140px 0;
 }
 
