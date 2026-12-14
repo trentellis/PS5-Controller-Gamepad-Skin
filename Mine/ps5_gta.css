@@ -5,6 +5,7 @@
 	height: 713px;
     width: 903px;
     position: absolute;
+	border: 10px solid red !important;
 }
 
 .ds4.disconnected {
