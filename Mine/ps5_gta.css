@@ -1,7 +1,7 @@
 /*BEGIN PS5 Controller Styling*/
 
 .controller.ds4 {
-    background: url(Base.png);
+    background: url("https://raw.githubusercontent.com/trentellis/PS5-Controller-Gamepad-Skin/main/Mine/Base.png");
 	height: 713px;
     width: 903px;
     position: absolute;
