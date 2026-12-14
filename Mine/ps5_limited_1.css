@@ -77,6 +77,8 @@
     background: url(Touchpad2.png);
 }
 
+
+
 .ds4 .meta {
     width: 56px;
     height: 44px;
@@ -232,6 +234,120 @@
 
 .ds4 .face.pressed {
     background-position-y: 69px;
+}
+/* ==================================
+   CUSTOM REACTIVE PS5 LIGHTBAR
+   ================================== */
+
+/* DEFAULT LIGHTBAR */
+.controller.ds4 .touchpad::after {
+    content: "";
+    position: absolute;
+
+    /* Lightbar placement */
+    left: 8%;
+    top: 96%;
+
+    width: 84%;
+    height: 6px;
+
+    border-radius: 12px;
+    pointer-events: none;
+
+    background: #0088ff;
+
+    box-shadow:
+        0 0 8px #0088ff,
+        0 0 18px #0088ff;
+
+    transition:
+        background 0.15s,
+        box-shadow 0.15s;
+}
+
+
+/* ==================================
+   X BUTTON: BRIGHT BLUE
+   ================================== */
+
+.controller.ds4:has(.button.a.pressed)
+.touchpad::after {
+
+    background: #00bfff;
+
+    box-shadow:
+        0 0 12px #00bfff,
+        0 0 28px #00bfff,
+        0 0 45px #00bfff;
+
+    animation: none;
+}
+
+
+/* ==================================
+   LEFT STICK MOVEMENT: BLUE/PINK
+   ================================== */
+
+/*
+   Gamepad Viewer sets the centered stick to:
+
+   margin-left: 0px;
+   margin-top: 0px;
+
+   If the values differ, the stick
+   has moved away from center.
+*/
+
+.controller.ds4:has(
+    .sticks .stick.left[style]:not(
+        [style*="margin-left: 0px; margin-top: 0px;"]
+    )
+) .touchpad::after {
+
+    animation: neonPulse 0.6s infinite alternate;
+}
+
+
+/* ==================================
+   R2 TRIGGER: ORANGE
+   ================================== */
+
+.controller.ds4:has(
+    .trigger.right[style*="opacity: 1"]
+) .touchpad::after {
+
+    background: #ff7700;
+
+    box-shadow:
+        0 0 12px #ff7700,
+        0 0 25px #ff7700,
+        0 0 45px #ff7700;
+
+    animation: none;
+}
+
+
+/* ==================================
+   BLUE/PINK PULSE ANIMATION
+   ================================== */
+
+@keyframes neonPulse {
+
+    0% {
+        background: #00bfff;
+
+        box-shadow:
+            0 0 15px #00bfff,
+            0 0 35px #00bfff;
+    }
+
+    100% {
+        background: #ff00cc;
+
+        box-shadow:
+            0 0 15px #ff00cc,
+            0 0 35px #ff00cc;
+    }
 }
 
 /*END PS5 Controller Styling*/
